@@ -1,28 +1,15 @@
 # Angular + ASP.NET Core Full-Stack Application
 
-An original full-stack sample demonstrating a modern Angular frontend integrated with an ASP.NET Core Web API.
+An original full-stack portfolio sample demonstrating an Angular client integrated with an ASP.NET Core API.
 
-## Goals
-- Build a responsive, accessible user interface.
-- Integrate Angular services with typed REST API contracts.
-- Demonstrate validation, error handling, and authentication-aware flows.
-- Include automated tests across the stack.
+## Implemented starter
+- ASP.NET Core controller example for listing and creating work items.
+- Typed Angular `HttpClient` service for the corresponding API operations.
 
-## Planned stack
-Angular, TypeScript, ASP.NET Core Web API, C#, Entity Framework Core, SQL Server, and Docker.
+## Integration note
+The API route is `/api/workitems`. Configure the Angular development proxy or deployment reverse proxy to forward `/api` requests to the ASP.NET Core host. Add `provideHttpClient()` to the Angular application providers.
 
-## Planned features
-- Example business workflow with list, detail, create, and update screens
-- Client- and server-side validation
-- API integration and loading/error states
-- Authentication-ready structure
-- Unit and integration tests
+## Next steps
+Add the Angular workspace and screens, persistence with EF Core, authentication, validation UX, automated tests, Docker, and CI.
 
-## Roadmap
-- [ ] Frontend and backend solution structure
-- [ ] Sample domain and API contracts
-- [ ] Responsive Angular screens
-- [ ] Frontend-to-API integration
-- [ ] Tests, local setup guide, and CI
-
-Exact framework versions and commands will be recorded with the implementation. All code will be original portfolio sample work.
+All code is original portfolio sample work.
